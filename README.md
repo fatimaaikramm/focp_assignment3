@@ -1,38 +1,38 @@
 # focp_assignment3
 A C++ project demonstrating grayscale image processing using 2D arrays, 3×3 filter kernels, and convolution with averaging, sharpening and edge detection filters.
 
-Image Processing Using 2D Arrays in C++
+# Image Processing Using 2D Arrays in C++
 
-Overview
+# Overview
 
 This project is developed for FOCP Assignment 3. It demonstrates basic grayscale image processing using 2D arrays and convolution in C++.
 
-Features
+# Features
 
-Generate a random 5×5 grayscale image.
+1.Generate a random 5×5 grayscale image.
 
-Display the original image.
+2.Display the original image.
 
-Select and apply three filters:
+3.Select and apply three filters:
 
-Averaging Filter
+i)Averaging Filter
 
-Sharpening Filter
+ii)Sharpening Filter
 
-Edge Detection Filter
+iii)Edge Detection Filter
 
-Use 3×3 kernels for convolution.
+4.Use 3×3 kernels for convolution.
 
-Handle boundaries using zero padding.
+5.Handle boundaries using zero padding.
 
-Display the resulting image.
+6.Display the resulting image.
 
-Technologies Used
+# Technologies Used
 
-C++
+1.C++
 
-2D Arrays
+2.2D Arrays
 
-Functions and Nested Loops
+3.Functions and Nested Loops
 
-Convolution
+4.Convolution
